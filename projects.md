@@ -24,9 +24,9 @@ permalink: /projects/
       <img src="https://janicewhitson.github.io/voiceofdata/data/case-studies/servicenow-itsm/SN-ITSM-IncidentOverview.png" alt="ServiceNow incident overview report" loading="lazy">
       <div><h3>ITSM Client Facing Reporting</h3><p>Inherited a ServiceNow reporting project mid-development, rebuilt it around the team's actual client-meeting needs, and delivered a usable first version in under four days.</p><p class="portfolio-tags"><span>Power BI</span><span>ServiceNow</span><span>DAX</span></p></div>
     </a>
-    <a class="portfolio-project" href="https://janicewhitson.github.io/voiceofdata/data/case-studies/renewals-reporting/">
+    <a class="portfolio-project" href="{{ '/projects/internal-renewals-dashboard/' | relative_url }}">
       <img src="https://janicewhitson.github.io/voiceofdata/data/case-studies/renewals-reporting/IntRenewalThumb.png" alt="Internal renewals report" loading="lazy">
-      <div><h3>Internal Renewals Reporting</h3><p>Created a renewals view for Operations staff whose needs weren't served by the company portal. Adopted by the team within six weeks and later used in Director meetings.</p><p class="portfolio-tags"><span>Excel</span><span>Power Query</span></p></div>
+      <div><h3>Internal Renewals Dashboard</h3><p>Developed an Excel dashboard to give Client Operations a clearer view of upcoming renewals, with team, individual and Account Executive reporting.</p><p class="portfolio-tags"><span>Excel</span><span>Power Query</span></p></div>
     </a>
     <a class="portfolio-project" href="{{ '/projects/client-renewal-tracker/' | relative_url }}">
       <img src="https://janicewhitson.github.io/voiceofdata/data/case-studies/clientrenewaltracking/CLT-2024-Summary.png" alt="Client Renewal Tracker summary" loading="lazy">
