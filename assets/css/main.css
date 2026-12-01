@@ -296,14 +296,17 @@ a { color: var(--color-accent); }
 }
 
 /* ===== Credentials ===== */
-.credential-card {
-  padding: 1rem 1.25rem;
-  border: 1px solid var(--color-border);
-  border-radius: 9px;
-  background: var(--color-surface);
-}
+.credential-year { margin: 1.5rem 0; }
+.credential-year h2 { font-size: 1.15rem; border-bottom: 1px solid var(--color-border); padding-bottom: .35rem; margin: 0 0 .65rem; }
+.credential-list { display: grid; gap: .65rem; }
+.credential-card { display: grid; grid-template-columns: 88px minmax(0, 1fr); align-items: center; gap: 1rem; padding: .65rem .85rem; border: 1px solid var(--color-border); border-radius: 9px; background: var(--color-surface); }
 .credential-featured { border-left: 5px solid var(--color-accent); }
-.credential-card h3 { margin: 0 0 0.25rem; font-size: 1.05rem; }
-.credential-card p { margin: 0.5rem 0 0; }
-.credential-card .credential-meta { margin: 0; font-size: 0.875rem; color: var(--color-text-muted); }
-.credential-card ul { margin: 0.75rem 0 0; padding-left: 1.25rem; }
+.credential-visual { width: 88px; height: 88px; display: flex; align-items: center; justify-content: center; }
+.credential-visual img, .credential-visual svg { width: 100%; height: 100%; object-fit: contain; }
+.credential-card h3 { margin: 0; font-size: 1rem; line-height: 1.4; }
+.credential-card .credential-meta { margin: .2rem 0; font-size: .85rem; color: var(--color-text-muted); }
+.credential-link { font-size: .8rem; }
+@media (max-width: 600px) {
+  .credential-card { grid-template-columns: 60px minmax(0, 1fr); gap: .75rem; padding: .6rem; }
+  .credential-visual { width: 60px; height: 60px; }
+}
