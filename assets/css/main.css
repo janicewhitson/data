@@ -279,3 +279,10 @@ a { color: var(--color-accent); }
 .portfolio-project-featured {
   border-left: 5px solid var(--color-accent);
 }
+
+/* ===== Domain expertise tags ===== */
+.portfolio-tags-domain span {
+  border-color: color-mix(in srgb, #568578 80%, var(--color-text));
+  background: color-mix(in srgb, #568578 18%, var(--color-surface));
+  color: var(--color-text);
+}
