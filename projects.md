@@ -32,9 +32,9 @@ permalink: /projects/
       <img src="https://janicewhitson.github.io/voiceofdata/data/case-studies/clientrenewaltracking/CLT-2024-Summary.png" alt="Client Renewal Tracker summary" loading="lazy">
       <div><h3>Client Renewal Tracker</h3><p>Developed a renewal tracker for approximately 500 Adobe subscriptions, preventing order rejections and establishing the commercial significance of the annual renewal.</p><p class="portfolio-tags"><span>Excel</span></p></div>
     </a>
-    <a class="portfolio-project" href="https://janicewhitson.github.io/voiceofdata/data/case-studies/WinDisk/">
+    <a class="portfolio-project" href="{{ '/projects/windows-disk-utilization/' | relative_url }}">
       <img src="https://janicewhitson.github.io/voiceofdata/data/case-studies/WinDisk/WinDiskReport.png" alt="Windows disk utilisation report" loading="lazy">
-      <div><h3>Windows Disk Utilisation</h3><p>Standardised weekly infrastructure reporting with a repeatable process that combined multiple data sources, reduced preparation effort and improved consistency.</p><p class="portfolio-tags"><span>Excel</span><span>Power Query</span></p></div>
+      <div><h3>Windows Disk Utilization</h3><p>Automated the preparation of monthly disk utilization summaries, turning raw system exports into client-ready reporting with Excel and Power Query.</p><p class="portfolio-tags"><span>Excel</span><span>Power Query</span></p></div>
     </a>
     <a class="portfolio-project" href="{{ '/projects/partner-commission-tool/' | relative_url }}">
       <img src="https://janicewhitson.github.io/voiceofdata/data/case-studies/PartnerCommTool/PCTool-Existing.png" alt="Partner commission modelling tool" loading="lazy">
