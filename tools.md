@@ -16,16 +16,16 @@ permalink: /tools/
 </section>
 
 <section class="portfolio-projects">
+  <h2>Analytical Practices</h2>
+  <p class="portfolio-tags"><span>KPI Definition &amp; Governance</span><span>Self-Service Reporting Design</span><span>Stakeholder Reporting</span><span>Data Storytelling</span><span>Dashboard Performance &amp; Maintainability</span><span>Reporting Automation</span></p>
+</section>
+
+<section class="portfolio-projects">
   <h2>Query &amp; Data</h2>
   <p class="portfolio-tags"><span>SQL (working knowledge)</span><span>Data Reconciliation</span><span>Databricks (validation &amp; review)</span><span>ETL / Data Transformation</span></p>
 </section>
 
 <section class="portfolio-projects">
-  <h2>Practices &amp; Concepts</h2>
-  <p class="portfolio-tags"><span>KPI Definition &amp; Governance</span><span>Self-Service Reporting Design</span><span>Stakeholder Reporting</span><span>Data Storytelling</span><span>Dashboard Performance &amp; Maintainability</span><span>Reporting Automation</span></p>
-</section>
-
-<section class="portfolio-projects">
   <h2>Domain Expertise</h2>
-  <p class="portfolio-tags"><span>Client Operations</span><span>Software Licensing</span><span>SaaS Renewals</span><span>Reseller &amp; Channel Operations</span><span>Procurement &amp; Vendor Reporting</span></p>
+  <p class="portfolio-tags portfolio-tags-domain"><span>Client Operations</span><span>Software Licensing</span><span>SaaS Renewals</span><span>Reseller &amp; Channel Operations</span><span>Procurement &amp; Vendor Reporting</span></p>
 </section>
