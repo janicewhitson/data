@@ -286,3 +286,11 @@ a { color: var(--color-accent); }
   background: color-mix(in srgb, #568578 18%, var(--color-surface));
   color: var(--color-text);
 }
+
+@media (prefers-color-scheme: dark) {
+  .portfolio-tags-domain span {
+    border-color: #83B9A5;
+    background: #304B42;
+    color: #D4EEE3;
+  }
+}
