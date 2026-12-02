@@ -3,12 +3,12 @@ title: About me
 permalink: /about/
 ---
 
-Behind every business question is data. Working primarily with Excel and Power BI, I focus on building reports and data models to turn that data into answers people can actually use.
+Having spent nearly 20 years in the IT reseller industry, I've experienced first-hand how reporting can be technically accurate yet still leave important parts of the business invisible. My background in client operations, licensing, and sales support continues to shape how I approach business intelligence.
 
-My background in client operations, licensing, and sales support shapes how I approach business intelligence. I've experienced first-hand how reporting can be technically accurate yet still leave important parts of the business invisible.
+Long before moving into a formal BI role, I was developing reports and analytical tools to address challenges I encountered in my day-to-day work. Working primarily with Excel and Power BI, I bring that operational perspective to report development and data modelling.
 
 My approach is grounded in a few key principles:
 
 - Metrics only matter if everyone is working from the same definition.
 - Dashboards should reflect how decisions are made.
-- Clean design matters, but so do performance and long-term maintainability.
+- A well-designed report should be easy to use, perform well and not depend on its original developer for ongoing maintenance.
