@@ -12,3 +12,13 @@ My approach is grounded in a few key principles:
 - Metrics only matter if everyone is working from the same definition.
 - Dashboards should reflect how decisions are made.
 - A well-designed report should be easy to use, perform well and not depend on its original developer for ongoing maintenance.
+
+
+<nav class="about-mobile-nav" aria-labelledby="about-mobile-heading">
+  <h2 id="about-mobile-heading">Explore my portfolio</h2>
+  <div class="about-mobile-links">
+    <a class="about-mobile-primary" href="{{ '/projects/' | relative_url }}">View Projects <span aria-hidden="true">→</span></a>
+    <a href="{{ '/tools/' | relative_url }}">Tools</a>
+    <a href="{{ '/licenses/' | relative_url }}">Credentials</a>
+  </div>
+</nav>
