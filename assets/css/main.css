@@ -310,3 +310,58 @@ a { color: var(--color-accent); }
   .credential-card { grid-template-columns: 60px minmax(0, 1fr); gap: .75rem; padding: .6rem; }
   .credential-visual { width: 60px; height: 60px; }
 }
+
+/* ===== Mobile About page navigation ===== */
+.about-mobile-nav { display: none; }
+
+@media (max-width: 768px) {
+  .about-mobile-nav {
+    display: block;
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--color-border);
+  }
+  .about-mobile-nav h2 {
+    font-size: 1.15rem;
+    margin: 0 0 .75rem;
+  }
+  .about-mobile-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .65rem;
+  }
+  .about-mobile-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: .65rem .75rem;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+  }
+  .about-mobile-links .about-mobile-primary {
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    background: #365E51;
+    border-color: #365E51;
+    color: #FAFAF8;
+  }
+  .about-mobile-links a:hover { border-color: var(--color-accent); }
+  .about-mobile-links a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}
+
+@media (max-width: 768px) and (prefers-color-scheme: dark) {
+  .about-mobile-links .about-mobile-primary {
+    background: #83B9A5;
+    border-color: #83B9A5;
+    color: #14141A;
+  }
+}
